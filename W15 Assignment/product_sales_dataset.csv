@@ -1,0 +1,9 @@
+Product,Sales,Category,Region
+Laptop,150,Electronics,North
+Smartphone,300,Electronics,South
+Tablet,180,Electronics,East
+Monitor,120,Accessories,West
+Keyboard,250,Accessories,North
+Mouse,220,Accessories,South
+Headphones,170,Accessories,East
+Printer,90,Electronics,West

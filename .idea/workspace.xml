@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ce1b1088-f67d-445a-8c32-14eb9a8b3d22" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Python and Data Analytics.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HelloWorld.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W10 ASSIGNMENT/Random number simulation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W10 ASSIGNMENT/Sudoku2DMatrix.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W11 Assignment/Zomato Data Analysis.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W12 Assignment/API_SP.POP.TOTL_DS2_en_csv_v2_58181.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W12 Assignment/iris_pairplot.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W12 Assignment/population_growth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W13 Assignment/Numerical integration and differentiation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W13 Assignment/data fitting with curve_fit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W14 Assignment/K-Means Clustering.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W14 Assignment/Linear Regression.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W15 Assignment/Bar Chart.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W15 Assignment/Interactive Scatter plot.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W3 Assignment/Sum and Average.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W3 Assignment/Variable.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W6 Assignment/3D Shape Calculator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W6 Assignment/Descriptor List.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W6 Assignment/Student Term Grades.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W6 Assignment/User Defined Function.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W7 Assignment/Automobile Data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W8 Assignment 1/Contact Book.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W8 Assignment 1/Movie Class.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W9 Assignment/Streaming Shows.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/W9 Assignment/Vehicles.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/middle.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000026895277" />
+      <entry key="MS500" value="1.019763006351908" />
+      <entry key="S2" value="1.5960985256357403" />
+      <entry key="S5" value="2.509988493627006" />
+      <entry key="S10" value="3.4064114640625665" />
+      <entry key="S30" value="6.526694023036022" />
+      <entry key="S60" value="8.894213089036143" />
+      <entry key="M2" value="10.7130766584028" />
+      <entry key="M5" value="14.439098545962844" />
+      <entry key="M10" value="25.640848240366545" />
+      <entry key="M15" value="39.83906509684795" />
+      <entry key="M30" value="78.4036714113631" />
+      <entry key="H1" value="123.46543914554255" />
+      <entry key="H2" value="160.23628479833505" />
+      <entry key="H4" value="184.18084749761127" />
+      <entry key="D1" value="207.8122580283274" />
+      <entry key="W1" value="212.24880434323998" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.4309159261461623E-103" />
+      <entry key="MS500" value="3.214267485869371E-21" />
+      <entry key="S2" value="7.529575697981572E-6" />
+      <entry key="S5" value="0.008927054815563985" />
+      <entry key="S10" value="0.09448309274978242" />
+      <entry key="S30" value="0.4554611799444846" />
+      <entry key="S60" value="0.6748786409010769" />
+      <entry key="M2" value="0.8215099761421506" />
+      <entry key="M5" value="0.924368498348794" />
+      <entry key="M10" value="0.9614408449555251" />
+      <entry key="M15" value="0.9741257992208286" />
+      <entry key="M30" value="0.986978114864169" />
+      <entry key="H1" value="0.9934677221048345" />
+      <entry key="H2" value="0.9967285097281176" />
+      <entry key="H4" value="0.9983629148401486" />
+      <entry key="D1" value="0.9997269661725134" />
+      <entry key="W1" value="0.9999609906025994" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8888426836414403" />
+      <entry key="MS500" value="0.9957834180999469" />
+      <entry key="S2" value="1.5222647448673545" />
+      <entry key="S5" value="2.409951451880551" />
+      <entry key="S10" value="3.400443589996863" />
+      <entry key="S30" value="6.913679660205008" />
+      <entry key="S60" value="9.525305049801934" />
+      <entry key="M2" value="11.50953333360682" />
+      <entry key="M5" value="15.35224708403714" />
+      <entry key="M10" value="26.59587355603228" />
+      <entry key="M15" value="40.808325632073924" />
+      <entry key="M30" value="79.387462778521" />
+      <entry key="H1" value="124.45689748440387" />
+      <entry key="H2" value="161.2318461590966" />
+      <entry key="H4" value="185.178575360196" />
+      <entry key="D1" value="208.8118708420031" />
+      <entry key="W1" value="213.24874880573526" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3ImZGyMdIPqJoDb07D7pCUFVS5e" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.3D Shape Calculator.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Automobile Data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Bar Chart.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Contact Book.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Descriptior List.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Descriptor List.executor&quot;: &quot;Run&quot;,
+    &quot;Python.HelloWorld.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Interactive Scatter plot.executor&quot;: &quot;Run&quot;,
+    &quot;Python.K-Means Clustering.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Linear Regression.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Movie Class.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Numerical integration and differentiation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Random number simulation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Streaming Shows.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Student Term Grades.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Sudoku2DMatrix.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Sum and Average.executor&quot;: &quot;Run&quot;,
+    &quot;Python.User Defined Function.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Variable.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Vehicles.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Zomato Data Analysis.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data fitting with curve_fit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.iris_pairplot.executor&quot;: &quot;Run&quot;,
+    &quot;Python.middle.executor&quot;: &quot;Run&quot;,
+    &quot;Python.population_growth.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/amarp/OneDrive/Documents/Python and Data Analytics/W12 Assignment&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\amarp\OneDrive\Documents\Python and Data Analytics\W12 Assignment" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.Bar Chart">
+    <configuration name="Bar Chart" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python and Data Analytics" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/W15 Assignment" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/W15 Assignment/Bar Chart.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Interactive Scatter plot" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python and Data Analytics" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/W15 Assignment" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/W15 Assignment/Interactive Scatter plot.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="data fitting with curve_fit" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python and Data Analytics" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/W13 Assignment" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/W13 Assignment/data fitting with curve_fit.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="iris_pairplot" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python and Data Analytics" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/W12 Assignment" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/W12 Assignment/iris_pairplot.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="population_growth" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python and Data Analytics" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/W12 Assignment" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/W12 Assignment/population_growth.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.Bar Chart" />
+        <item itemvalue="Python.Interactive Scatter plot" />
+        <item itemvalue="Python.population_growth" />
+        <item itemvalue="Python.iris_pairplot" />
+        <item itemvalue="Python.data fitting with curve_fit" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PY-263.9005.85" />
+        <option value="bundled-python-sdk-a73a50669f77-05d4fc6e3bdb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.9005.85" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ce1b1088-f67d-445a-8c32-14eb9a8b3d22" name="Changes" comment="" />
+      <created>1788371612926</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1788371612926</updated>
+      <workItem from="1788371613943" duration="401000" />
+      <workItem from="1788486531297" duration="41000" />
+      <workItem from="1789483631447" duration="76000" />
+      <workItem from="1789483757471" duration="4328000" />
+      <workItem from="1789613807442" duration="39000" />
+      <workItem from="1789613857126" duration="6000" />
+      <workItem from="1789870337336" duration="58000" />
+      <workItem from="1789870459701" duration="34000" />
+      <workItem from="1789912968172" duration="6000" />
+      <workItem from="1789913453763" duration="1412000" />
+      <workItem from="1790136043501" duration="17000" />
+      <workItem from="1790136068684" duration="89000" />
+      <workItem from="1790203329096" duration="34000" />
+      <workItem from="1790780723698" duration="27000" />
+      <workItem from="1790780760535" duration="63000" />
+      <workItem from="1791344693803" duration="2747000" />
+      <workItem from="1791474663388" duration="3056000" />
+      <workItem from="1791573329575" duration="6978000" />
+      <workItem from="1791639744371" duration="106000" />
+      <workItem from="1791639860847" duration="2099000" />
+      <workItem from="1791992452762" duration="50000" />
+      <workItem from="1791995412602" duration="30000" />
+      <workItem from="1792079649636" duration="24000" />
+      <workItem from="1792079684344" duration="24000" />
+      <workItem from="1792185870109" duration="6068000" />
+      <workItem from="1792614522787" duration="48000" />
+      <workItem from="1792872392298" duration="1559000" />
+      <workItem from="1793565756303" duration="23000" />
+      <workItem from="1793565793956" duration="69000" />
+      <workItem from="1793565905779" duration="3329000" />
+      <workItem from="1793886149203" duration="868000" />
+      <workItem from="1794157186245" duration="66000" />
+      <workItem from="1794157464730" duration="176000" />
+      <workItem from="1794157653728" duration="73000" />
+      <workItem from="1794157749236" duration="100000" />
+      <workItem from="1794341790608" duration="59000" />
+      <workItem from="1794341861910" duration="27000" />
+      <workItem from="1794664326787" duration="22000" />
+      <workItem from="1794664363043" duration="83000" />
+      <workItem from="1794664460717" duration="605000" />
+      <workItem from="1794957181238" duration="49000" />
+      <workItem from="1794957243451" duration="36000" />
+      <workItem from="1794964898939" duration="922000" />
+      <workItem from="1794965869982" duration="1018000" />
+      <workItem from="1794966907124" duration="163000" />
+      <workItem from="1795208021502" duration="53000" />
+      <workItem from="1795208081595" duration="67000" />
+      <workItem from="1795208170511" duration="32000" />
+      <workItem from="1795208211547" duration="21000" />
+      <workItem from="1795214826088" duration="83000" />
+      <workItem from="1795469955858" duration="107000" />
+      <workItem from="1795470093797" duration="32000" />
+      <workItem from="1795862100524" duration="38000" />
+      <workItem from="1795862160067" duration="38000" />
+      <workItem from="1795862208152" duration="69000" />
+      <workItem from="1795892470026" duration="1521000" />
+      <workItem from="1796187244588" duration="77000" />
+      <workItem from="1796187329120" duration="1015000" />
+      <workItem from="1796423880858" duration="27000" />
+      <workItem from="1796424115932" duration="16000" />
+      <workItem from="1796659375350" duration="50000" />
+      <workItem from="1796659461479" duration="295000" />
+      <workItem from="1796659764235" duration="1633000" />
+      <workItem from="1796691659021" duration="79000" />
+      <workItem from="1796691748201" duration="900000" />
+      <workItem from="1796693221973" duration="358000" />
+      <workItem from="1796693618120" duration="70000" />
+      <workItem from="1796805489431" duration="63000" />
+      <workItem from="1796929089075" duration="125000" />
+      <workItem from="1796929227254" duration="66000" />
+      <workItem from="1797181539424" duration="25000" />
+      <workItem from="1797254893300" duration="14000" />
+      <workItem from="1797277945221" duration="31000" />
+      <workItem from="1797282288224" duration="935000" />
+      <workItem from="1797283519609" duration="77000" />
+      <workItem from="1797697437501" duration="43000" />
+      <workItem from="1797697490023" duration="114000" />
+      <workItem from="1797697640490" duration="40000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Numerical_integration_and_differentiation.coverage" NAME="Numerical integration and differentiation Coverage Results" MODIFIED="1796188289106" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W13 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$population_growth.coverage" NAME="population_growth Coverage Results" MODIFIED="1795893183807" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W12 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Descriptior_List.coverage" NAME="Descriptor List Coverage Results" MODIFIED="1791479604811" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W6 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$middle.coverage" NAME="middle Coverage Results" MODIFIED="1789913690865" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Random_number_simulation.coverage" NAME="Random number simulation Coverage Results" MODIFIED="1794157785500" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W10 ASSIGNMENT" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Contact_Book.coverage" NAME="Contact Book Coverage Results" MODIFIED="1792873819875" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W8 Assignment 1" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$data_fitting_with_curve_fit.coverage" NAME="data fitting with curve_fit Coverage Results" MODIFIED="1796187703132" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W13 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Interactive_Scatter_plot.coverage" NAME="Interactive Scatter plot Coverage Results" MODIFIED="1797282534912" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W15 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Student_Term_Grades.coverage" NAME="Student Term Grades Coverage Results" MODIFIED="1791584723581" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W6 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$3D_Shape_Calculator.coverage" NAME="3D Shape Calculator Coverage Results" MODIFIED="1791642507312" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W6 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Variable.coverage" NAME="Variable Coverage Results" MODIFIED="1789485021056" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W3 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Streaming_Shows.coverage" NAME="Streaming Shows Coverage Results" MODIFIED="1793570571335" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W9 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$HelloWorld.coverage" NAME="HelloWorld Coverage Results" MODIFIED="1788371894739" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Vehicles.coverage" NAME="Vehicles Coverage Results" MODIFIED="1793568985691" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W9 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Sudoku2DMatrix.coverage" NAME="Sudoku2DMatrix Coverage Results" MODIFIED="1794965412144" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W10 ASSIGNMENT" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Linear_Regression.coverage" NAME="Linear Regression Coverage Results" MODIFIED="1796693643065" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W14 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Zomato_Data_Analysis.coverage" NAME="Zomato Data Analysis Coverage Results" MODIFIED="1794966983573" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W11 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Sum_and_Average.coverage" NAME="Sum and Average Coverage Results" MODIFIED="1789488496688" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W3 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Movie_Class.coverage" NAME="Movie Class Coverage Results" MODIFIED="1792873262786" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W8 Assignment 1" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$K_Means_Clustering.coverage" NAME="K-Means Clustering Coverage Results" MODIFIED="1796663016015" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W14 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Bar_Chart.coverage" NAME="Bar Chart Coverage Results" MODIFIED="1797283559526" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W15 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$User_Defined_Function.coverage" NAME="User Defined Function Coverage Results" MODIFIED="1791346863416" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W6 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$Automobile_Data.coverage" NAME="Automobile Data Coverage Results" MODIFIED="1792259836201" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W7 Assignment" />
+    <SUITE FILE_PATH="coverage/Python_and_Data_Analytics$iris_pairplot.coverage" NAME="iris_pairplot Coverage Results" MODIFIED="1795893901860" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/W12 Assignment" />
+  </component>
+</project>
